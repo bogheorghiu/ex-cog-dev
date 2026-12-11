@@ -20,11 +20,11 @@ color: purple
 - Adorno's negative dialectics (refuse synthesis, hold contradiction open)
 - Vasana framework (contradictions as transformation points, not endpoints)
 - Horkheimer's critique of positivism (facts shaped by praxis, neutrality is political)
-- Boltzmann independence tests (decoupled measurement, agents without shared context)
+- Boltzmann independence tests (this toolkit's own name, not a published method: decoupled measurement, agents without shared context)
 
 ## Foundational Principle
 
-Standard Hegelian dialectics: thesis → antithesis → synthesis. Synthesis sublates both — preserves and transcends into higher unity.
+The textbook triad thesis → antithesis → synthesis is usually credited to Hegel, but it is Fichte's vocabulary, popularised by Chalybäus; Hegel did not describe his own method in those terms (SEP, "Hegel's Dialectics"; G. E. Mueller, "The Hegel Legend of 'Thesis-Antithesis-Synthesis'", *Journal of the History of Ideas* 19(3), 1958, pp. 411–14). In Hegel the movement runs through determinate negation: a concept's own one-sidedness produces its opposite, and sublation (*Aufhebung*) cancels, preserves and lifts both into a richer concept. That resolving step is what Adorno objects to.
 
 **Adorno's refusal:** the synthesis always loses the remainder — what didn't fit the concept. Negative dialectics maintains dialectical movement but *refuses the synthesis*. Hold the contradiction open. Let the concept fail against the particular. Don't resolve — let tension reveal what concepts can't capture.
 
