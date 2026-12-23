@@ -116,6 +116,12 @@ V showed its full description; H showed only names. No run errored; the longest 
 turns. Runs cost USD 0.07 to 0.16, so 150 fit under the cap. K1 fired in both arms and P01 in
 neither. One run each, so that says nothing about rates.
 
+**Stage 2 preflight, 2026-12-23: passed**, recorded before any counted stage 2 run. Four
+runs, USD 0.54 at list price. N listed the full new description; R listed names only and
+had the whole cue in context. No run errored; costs were USD 0.11 to 0.16. Stage 2 uses the
+same concurrency as stage 1 and adds `--keep-temp`, so replies can be read without reruns.
+C is not run: V fired far below the 60% that would make it worth running.
+
 ## Stage 1 reading, fixed now
 
 "Fires" is the rate on the 16 important non-factual prompts. "Clearly higher" means the
