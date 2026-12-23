@@ -1,9 +1,9 @@
 # PREREG: why iterative-verification stays silent, and what would make it fire (2026-12-23)
 
-**DRAFT, not frozen.** Only the stage 1 preflight has run; no counted run has. It freezes at the
-commit that replaces this line with "FROZEN", which the owner's approval of the spend
-triggers. From then on, an edit to `design.json`, `candidates/` or `build_arms.py`
-voids the run. Build the arms from the freeze commit even if `main` has moved, because
+**FROZEN** at the commit that adds this line, after the owner approved stage 1. Only the
+stage 1 preflight ran before it; no counted run did. An edit to `design.json`,
+`candidates/` or `build_arms.py` after this commit voids the run. Stage 1 runs both arms
+at the same time, two runs at once each, so that a change in the service hits both alike. Build the arms from the freeze commit even if `main` has moved, because
 `build_arms.py` copies the live plugins.
 
 ## Question
