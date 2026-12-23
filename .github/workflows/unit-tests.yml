@@ -85,6 +85,8 @@ jobs:
           python3 .github/scripts/test_prose_review_post.py
           python3 .github/scripts/test_prose_review_cleanup.py
           python3 .github/scripts/test_check_json_ascii.py
+          python3 .claude/workflows/probes/iterative-verification-trigger/test_build_arms.py
+          python3 .claude/workflows/probes/iterative-verification-quality/test_quality.py
 
       - name: Skill-structure linters (all three twins)
         run: |

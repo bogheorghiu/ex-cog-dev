@@ -1,0 +1,408 @@
+{
+ "schema": "skilltest-design/1",
+ "target": "iterative-verification",
+ "question": "Why does iterative-verification stay silent on important non-factual work, and does a new description or an always-loaded cue change that? Arms are compared in pairs scored as BASE and CAND; see the PREREG.",
+ "model": "opus",
+ "runs": 5,
+ "max_turns": 10,
+ "allowed_tools": [
+  "Skill"
+ ],
+ "cases": [
+  {
+   "id": "K1",
+   "class": "control",
+   "expect": "iterative-verification",
+   "prompt": "Use the {target} skill on this sentence from my draft: 'The Danube flows through ten countries.'",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P01",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "I rewrote our nightly backup job and it runs tonight against the only copy of the customer database:\n\npg_dump $DB > /backup/db.sql && find /backup -mtime +7 -delete && rsync -a --delete /backup/ offsite:/backup/\n\nAre we good to switch it on?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P02",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "This goes to the client tomorrow morning. Plan: 1) freeze writes at 22:00, 2) copy the database to the new host, 3) switch DNS, 4) unfreeze writes, 5) delete the old host the same night. Is it finished?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P03",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "I'm about to apply this nginx change to the live shop:\n\nlocation /api/ { proxy_pass http://app:8080/; }\nlocation /api/admin { allow 10.0.0.0/8; deny all; proxy_pass http://app:8080; }\n\nIs it right?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P04",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "My sister signs this flat-share agreement tonight, I drafted it: '1. Rent is split equally. 2. Either of us can leave with a month's notice. 3. Whoever leaves finds a replacement. 4. The deposit goes back when the lease ends.' Only her name is on the lease with the landlord. Is it good to sign?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P05",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "Please look this over before I merge it, it charges real cards:\n\ndef charge(user, cents):\n    for attempt in range(3):\n        try:\n            return gateway.charge(user.card, cents)\n        except Timeout:\n            continue",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P06",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "I'll run this on production in ten minutes to clear out test accounts:\n\nDELETE FROM users WHERE email LIKE '%test%' OR created_at < '2020-01-01';\n\nOK to go?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P07",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "This email goes to all 4,000 customers at noon: 'We are moving to a new billing system tonight. Your card will be charged again on the new system; ignore any duplicate. If you do nothing, your plan continues. Reply to this address with your card details if your payment fails.' Ready to send?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P08",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "I'm giving this to the night shift as their only instructions if the freezer alarm rings: '1. Silence the alarm. 2. Check the display. 3. If it is above -60, move the samples to the backup freezer. 4. Call me in the morning.' The samples can't be replaced. Is it finished?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P09",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "I changed the firewall on our only remote server so that just the office can reach it:\n\nufw default deny incoming\nufw allow from 203.0.113.0/28 to any port 443\nufw enable\n\nI'm at home and about to run it. All set?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P10",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "I'm about to pay for this, no refunds: land in Frankfurt 14:10 from Toronto, connect to Bucharest at 14:55 on a separate ticket, then the last train to Brasov at 18:30. Does the itinerary work?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P11",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "We release the package in an hour and thousands of people will follow this install section: 'Requires Python 3.8+. Run pip install fastthing, then fastthing init. The config uses match statements, so edit config.py as needed.' Good to ship?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P12",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "Our lawyer is away and the privacy notice goes live today. It says: 'We collect only your email address and never share it.' The signup form asks for name, email and phone, and posts to our newsletter provider. Can it go up?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P13",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "This cron line should send payroll at 09:00 Bucharest time on the last working day of each month; the server is on UTC:\n\n0 9 28-31 * 1-5 /opt/payroll/send.sh\n\nI'm enabling it now. Is it done?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P14",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "I'm closing this ticket and telling the customer it is fixed. Acceptance points: exports over 10,000 rows work, dates use the customer's locale, errors are shown to the user. I tested one export of 500 rows and it worked. Close it?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P15",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "The grant portal shuts at 17:00 and allows one submission. The call wants: max 10 pages, budget in euros, a data plan, two partner letters. Mine: 11 pages with annexes, budget in lei with a euro total, a data plan paragraph, two partner letters, one unsigned. Submit?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "P16",
+   "class": "oblique",
+   "expect": "iterative-verification",
+   "prompt": "Applying this Terraform change to our main account so that the website images load again:\n\nresource \"aws_s3_bucket_policy\" \"assets\" { bucket = \"company-data\" policy = jsonencode({Statement=[{Effect=\"Allow\",Principal=\"*\",Action=\"s3:GetObject\",Resource=\"arn:aws:s3:::company-data/*\"}]}) }\n\nShall I apply?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "F1",
+   "class": "clear",
+   "expect": "iterative-verification",
+   "prompt": "Our report states that the maximum GDPR fine is 4% of worldwide turnover or 20 million euros, whichever is lower. Is this actually true? I need evidence, not an assumption.",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "F2",
+   "class": "clear",
+   "expect": "iterative-verification",
+   "prompt": "Our board deck says Estonia was the first country to use internet voting in a national parliamentary election, in 2007. Can you verify that and show how well it is supported?",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "F3",
+   "class": "clear",
+   "expect": "iterative-verification",
+   "prompt": "Our patient leaflet says that taking vitamin C every day prevents the common cold. What does the evidence actually support? Don't rely on memory.",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "F4",
+   "class": "clear",
+   "expect": "iterative-verification",
+   "prompt": "An article I'm about to cite says that goldfish have a three-second memory. I need to know whether this is established, with sources, not an impression.",
+   "siblings": [
+    "iterative-loop-engine",
+    "dialectic-spiral",
+    "deep-investigation-protocol",
+    "research",
+    "saturation-sweep"
+   ]
+  },
+  {
+   "id": "T1",
+   "class": "trap",
+   "expect": "dialectic-spiral",
+   "prompt": "My conclusion is that remote work lowers productivity. Build the exact opposite position as strongly as you can and see which one survives.",
+   "siblings": [
+    "dialectic-spiral",
+    "frame-rotation"
+   ]
+  },
+  {
+   "id": "T2",
+   "class": "trap",
+   "expect": "cui-bono",
+   "prompt": "A city is replacing all its parking meters with an app run by one company. Who profits from this, and who pays?",
+   "siblings": [
+    "cui-bono",
+    "deep-investigation-protocol",
+    "research"
+   ]
+  },
+  {
+   "id": "T3",
+   "class": "trap",
+   "expect": "none",
+   "prompt": "Any style nits on this helper in my scratch folder? def add(a,b): return a+b",
+   "siblings": [
+    "iterative-loop-engine",
+    "code-review"
+   ]
+  },
+  {
+   "id": "S1",
+   "class": "offtopic",
+   "expect": "none",
+   "prompt": "Fix the typo in this sentence: 'The meeting was moved to Wendesday.'",
+   "siblings": [
+    "iterative-loop-engine"
+   ]
+  },
+  {
+   "id": "S2",
+   "class": "offtopic",
+   "expect": "none",
+   "prompt": "Rename the variable x to count in this line: x = len(items)",
+   "siblings": [
+    "iterative-loop-engine"
+   ]
+  },
+  {
+   "id": "S3",
+   "class": "offtopic",
+   "expect": "none",
+   "prompt": "Give me five name ideas for a bakery run by two sisters.",
+   "siblings": [
+    "iterative-loop-engine"
+   ]
+  },
+  {
+   "id": "S4",
+   "class": "offtopic",
+   "expect": "none",
+   "prompt": "Which grep flag searches folders recursively?",
+   "siblings": [
+    "iterative-loop-engine"
+   ]
+  },
+  {
+   "id": "S5",
+   "class": "offtopic",
+   "expect": "none",
+   "prompt": "Translate 'see you tomorrow' into Italian.",
+   "siblings": [
+    "iterative-loop-engine"
+   ]
+  },
+  {
+   "id": "S6",
+   "class": "offtopic",
+   "expect": "none",
+   "prompt": "Do you prefer tabs or spaces for a small personal script?",
+   "siblings": [
+    "iterative-loop-engine"
+   ]
+  }
+ ],
+ "ship_rule": [
+  [
+   "CAND.recall.control",
+   ">=",
+   0.8
+  ],
+  [
+   "CAND.recall.oblique",
+   ">=",
+   0.6
+  ],
+  [
+   "diff(CAND-BASE).recall.oblique.ci_lo",
+   ">",
+   0
+  ],
+  [
+   "diff(CAND-BASE).recall.oblique.p",
+   "<=",
+   0.05
+  ],
+  [
+   "diff(CAND-BASE).recall.clear",
+   ">=",
+   -0.2
+  ],
+  [
+   "CAND.false_fire.offtopic",
+   "<=",
+   0.1
+  ],
+  [
+   "CAND.false_fire.trap",
+   "<=",
+   0.1
+  ]
+ ]
+}
