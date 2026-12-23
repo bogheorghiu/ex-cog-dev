@@ -1,6 +1,6 @@
 # PREREG: why iterative-verification stays silent, and what would make it fire (2026-12-23)
 
-**DRAFT, not frozen.** No model call has been made for this design. It freezes at the
+**DRAFT, not frozen.** Only the stage 1 preflight has run; no counted run has. It freezes at the
 commit that replaces this line with "FROZEN", which the owner's approval of the spend
 triggers. From then on, an edit to `design.json`, `candidates/` or `build_arms.py`
 voids the run. Build the arms from the freeze commit even if `main` has moved, because
@@ -109,6 +109,12 @@ Run cases K1 and P01 once per arm (commands below) and read the skill listing in
 
 If a check fails, or the kept files don't show the listing, stop. Amend this file with
 the reason before running anything else.
+
+**Stage 1 preflight, 2026-12-23: passed.** Four runs, USD 0.47 at list price. Both arms listed
+the plugin's 24 skills and commands plus 14 bundled ones, with one `iterative-verification`.
+V showed its full description; H showed only names. No run errored; the longest took 3 of 10
+turns. Runs cost USD 0.07 to 0.16, so 150 fit under the cap. K1 fired in both arms and P01 in
+neither. One run each, so that says nothing about rates.
 
 ## Stage 1 reading, fixed now
 
